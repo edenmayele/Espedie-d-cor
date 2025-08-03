@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Bider fashion</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li>
+                    <a href="index.html">Accueil</a>
+                    <a href="model.html">Modeles</a>
+                    <a href="apropos.html"> A propos</a>
+                    <a href="contact.html">Contact</a>
+                </li>
+            </ul>
+        </nav>
+        <h1>Contactez - nous  </h1></a> 
+    </header>
+
+    <main>
+        
+       
+
+        <div class="formul">
+            <img src="whasapp.png" alt="whasapp">
+            
+ <a href="https://wa.me/243 828809467"></a>
+        <form onsubmit="return envoyerwhasapp()">
+            <input type="text" id="non" placeholder="votre nom"required> <br> 
+            <input type="email" id="email" placeholder="votre email" required> <br>
+            <textarea id="message" placeholder=" votre message..."rows="5"required ></textarea> <br>
+            
+            <button type="submit">Envoyer</button>
+
+            <script>
+                function envoyerwhasapp(){
+                    var nom = document.getElementById("nom").value;
+                    var email = document.getElementById("email").value;
+
+                    var message = document.getElementById("message").value;
+                     var text = 'bonjour, je suis $ {nom}%OAEmail: ${email} %${message}';
+                     var numeroAdmin = "243828809467 ";
+                     var url = 'https://wa.me/${0828809467}?text = ${encodeURIComponent(text)}';
+                                        window.open(url,'_blank'); return false;
+
+                }
+            </script>
+        </form>
+        </div>
+    </main>
+    
+    <footer>
+        <a href="https://wa.me/243 828809467"><img title="whasapp" src="whasapp.png" alt=""></a>
+    
+        <a href="https://www.facebook.com/Espedie lazubien"><img title="facebook" src="facebook.png" alt=""></a>
+    </footer>
+</body>
+</html>
